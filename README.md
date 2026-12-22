@@ -26,7 +26,7 @@ Place your fisheye sky-camera JPEGs under `data/` (or set `SKIPPD_DATA_DIR` to a
 Example if images stay in CloudPred-PV:
 
 ```bash
-export SKIPPD_DATA_DIR=/path/to/SkyGPT/Codes/CloudPred-PV/Data
+export SKIPPD_DATA_DIR=/path/to/CloudPred-PV/Data
 ```
 
 ### What each image must provide
